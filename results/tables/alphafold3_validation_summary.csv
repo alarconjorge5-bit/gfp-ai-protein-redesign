@@ -1,0 +1,4 @@
+variant,mean_plddt_all,mean_plddt_barrel,mean_plddt_chromophore_shell,af3_ptm,has_clash,fraction_disordered,rmsd_vs_AF_all_A,rmsd_vs_AF_core_A,rmsd_vs_1EMA_A,rmsd_vs_2B3P_A,rmsd_chromophore_shell_A,self_consistency_pass
+Design_01,96.06,96.7,93.53,0.93,0.0,0.0,0.253,0.211,0.342,0.869,0.318,True
+Design_03,95.81,96.27,93.2,0.92,0.0,0.0,0.291,0.218,0.373,0.88,0.249,True
+Design_10,96.05,96.55,93.91,0.93,0.0,0.0,0.273,0.211,0.341,0.86,0.239,True

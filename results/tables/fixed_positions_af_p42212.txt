@@ -1,0 +1,9 @@
+# ProteinMPNN fixed positions for AF-P42212-F1.pdb (full-length GFP, 238 aa, 1-based)
+# Chromophore tripeptide: SER65-TYR66-GLY67 | Cutoff: <= 5.0 A
+# Total locked positions: 28 / 238
+
+FOR_COLAB_POSICIONES_FIJAS (comma-separated):
+42, 44, 46, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 92, 94, 96, 112, 121, 145, 148, 150, 165, 183, 203, 205, 220, 222
+
+FOR_CLI_SPACE_SEPARATED:
+42 44 46 60 61 62 63 64 65 66 67 68 69 70 92 94 96 112 121 145 148 150 165 183 203 205 220 222
