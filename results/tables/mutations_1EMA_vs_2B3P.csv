@@ -1,0 +1,11 @@
+resnum,1EMA_aa,2B3P_sfGFP_aa,mutation,min_dist_to_CRO_A,inside_locked_shell
+30,S,R,S30R,10.62,False
+39,Y,N,Y39N,13.02,False
+64,F,L,F64L,1.33,True
+99,F,S,F99S,12.98,False
+105,N,T,N105T,15.7,False
+145,Y,F,Y145F,3.6,True
+153,M,T,M153T,13.07,False
+163,V,A,V163A,7.38,False
+171,I,V,I171V,15.06,False
+206,A,V,A206V,8.74,False
