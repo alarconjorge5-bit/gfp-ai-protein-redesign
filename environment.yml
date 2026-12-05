@@ -1,0 +1,11 @@
+name: gfp-redesign
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - biopython
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
